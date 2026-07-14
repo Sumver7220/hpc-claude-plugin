@@ -1,0 +1,15 @@
+{
+  "name": "hpc-toolkit-marketplace",
+  "description": "Marketplace for the hpc-toolkit plugin",
+  "owner": {
+    "name": "Anson Chang"
+  },
+  "plugins": [
+    {
+      "name": "hpc-toolkit",
+      "description": "hepiuscare 專案開發規約 skill 集合：MR/commit/push 前自查清單、DB schema migration 規約",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}
